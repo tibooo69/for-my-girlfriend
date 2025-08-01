@@ -1,0 +1,59 @@
+body {
+  margin: 0;
+  font-family: 'Pacifico', cursive;
+  background: linear-gradient(to bottom right, #ffe0f0, #ffcce0);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.screen {
+  display: none;
+  text-align: center;
+  padding: 20px;
+}
+
+.screen-1 {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.screen-2 .gf-img {
+  max-width: 100%;
+  border-radius: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+}
+
+.screen-2 .message {
+  font-size: 1.2rem;
+  color: #d63384;
+}
+
+button {
+  background-color: #ff69b4;
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 30px;
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  transition: transform 0.2s ease-in-out;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+.hidden {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  .screen-2 .message {
+    font-size: 1rem;
+  }
+}
